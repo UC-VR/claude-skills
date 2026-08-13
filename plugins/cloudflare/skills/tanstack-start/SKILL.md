@@ -68,9 +68,9 @@ PROJECT_NAME/
 {
   "react": "^19.0.0",
   "react-dom": "^19.0.0",
-  "@tanstack/react-router": "^1.120.0",
-  "@tanstack/react-start": "^1.120.0",
-  "drizzle-orm": "^0.38.0",
+  "@tanstack/react-router": "^1.170.0",
+  "@tanstack/react-start": "^1.168.0",
+  "drizzle-orm": "^0.45.0",
   "better-auth": "^1.2.0",
   "zod": "^3.24.0",
   "class-variance-authority": "^0.7.0",
@@ -147,7 +147,7 @@ export default defineConfig({
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "PROJECT_NAME",
-  "compatibility_date": "2025-04-01",
+  "compatibility_date": "2026-08-01",
   "compatibility_flags": ["nodejs_compat"],
   "main": "@tanstack/react-start/server-entry",
   "account_id": "ACCOUNT_ID",
